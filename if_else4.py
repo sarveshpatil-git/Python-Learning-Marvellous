@@ -1,5 +1,7 @@
 Age=int(input("Enter your age:"))
 
+#logical and or ...
+
 if ((Age>=0) and (Age<=10)):
     print("Ticket Price : Free")
 elif ((Age>=11) and (Age<=40)):
